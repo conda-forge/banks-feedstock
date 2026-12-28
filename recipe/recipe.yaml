@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: banks
-  version: 2.5.1
+  version: "2.5.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/banks-${{ version }}.tar.gz
-  sha256: a7ca5c250b605ae90cfd6e4ca5dd6ce2ee377d5d59021b6feba44e345910026d
+  sha256: dbee5b5197b76372ef6333fee8dae3a5ea1ac283ba37aa7540be32295786a341
 
 build:
   number: 0
@@ -30,7 +30,6 @@ requirements:
     - pydantic
     - deprecated
     - platformdirs
-    - typing_extensions
 tests:
   - python:
       imports:
